@@ -1,0 +1,29 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio cache
+.vs/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Generated files
+*.cache
+*.ide
+
+# Backup & logs
+*.log
+
+# NuGet
+*.nupkg
+packages/
+
+# Visual Studio Code directories
+.vscode/
+
+# Rider directories
+.idea/
